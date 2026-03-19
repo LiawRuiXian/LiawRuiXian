@@ -5,7 +5,7 @@
 ---
 
 ## 🌟 About Me
-- 🔭 Currently working on **Multi-Factor-Long-Short-Trading-Strategy**  
+- 🔭 Currently working on ****  
 - 🌱 Learning **Deep Learning, Reinforcement Learning**  
 - 🤝 Open to collaborate on **Quantitative Finance & ML/AI projects**  
 - 💬 Ask me about **Python, C++, Data Science, Artificial Intelligence**  
@@ -36,20 +36,11 @@
 ![Statsmodels](https://img.shields.io/badge/Statsmodels-0C4D8F?style=for-the-badge&logo=python&logoColor=white)
 ---
 
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=LiawRuiXian&show_icons=true&theme=radical)  
-![Streak](https://streak-stats.demolab.com/?user=LiawRuiXian&theme=radical)  
----
-
 ## 🚀 Projects Highlights
 
 | Project | Description | Link |
 |---------|-------------|------|
 | **Portfolio-Optimiser-Wizard** | A Portfolio Optimiser Dashboard designed for non-finance professional  | [Repo](https://github.com/LiawRuiXian/Portfolio-Optimiser-Wizard) |
-| **ML Option Pricing** | Using ML to estimate local volatility surfaces | [Repo](https://github.com/LiawRuiXian/ML-option-pricing) |
-| **Multi-Factor-Long-Short-Trading-Strategy** | As the name says | [Repo](https://github.com/LiawRuiXian/Multi-Factor-Long-Short-Trading-Strategy) |
-
 ---
 
 ## 💬 Let’s Connect
